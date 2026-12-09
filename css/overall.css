@@ -1,0 +1,15 @@
+/* ======================== Overall ======================== */
+
+/* The overall page */
+.overall
+{
+    margin: 0;
+}
+
+/* Font setup */
+.kanit-regular
+{
+    font-family: 'Kanit', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}

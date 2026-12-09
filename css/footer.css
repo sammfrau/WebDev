@@ -1,0 +1,44 @@
+/* ========================= Footer ======================== */
+
+/* The footer overall */
+.footer
+{
+    background-color: black;
+}
+
+/* The footer's neurodivergent image */
+.footer > img
+{
+    display: block;
+    margin: 0 auto;
+    padding-top: 25px;
+    width: 300px;
+    height: fit-content;
+}
+
+/* The footer's neocities area */
+.footer > div
+{
+    display: flex;
+    padding-top: 5px;
+    justify-content: center;
+    align-items: center;
+}
+
+/* The footer's neocities text */
+.footer > div > p
+{
+    padding-right: 5px;
+    color: lightgrey;
+    font-family: monospace;
+    font-size: 2em;
+    font-weight: bold;
+    text-align: right;
+}
+
+/* The footer's neocities image */
+.footer > div > img
+{
+    width: 200px;
+    height: fit-content;
+}

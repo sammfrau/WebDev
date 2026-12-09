@@ -8,9 +8,9 @@ let buttonAbout  = document.getElementById('buttonAbout');
 let buttonVideos  = document.getElementById('buttonVideos');
 
 // Defining elements
-let linkHome = '/index.html';
-let linkAbout = '/about.html';
-let linkVideos = '/videos.html';
+let linkHome = './index.html';
+let linkAbout = './about.html';
+let linkVideos = './videos.html';
 
 
 // Shows or hides an area when a button is clicked
@@ -56,6 +56,3 @@ buttonVideos.addEventListener('click', function()
 {
     gotoLink(linkVideos);
 });
-
-
-/* =================================== In This Page ================================== */

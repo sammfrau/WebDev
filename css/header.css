@@ -1,0 +1,50 @@
+/* ========================= Header ======================== */
+
+/* The header overall */
+.header
+{
+    display: flex;
+    background-color: black;
+    padding: 5px;
+    align-items: center;
+}
+
+/* The header's menu button*/
+.header > span
+{
+    font-size: 32px;
+    background-color: darkgrey;
+    color: darkslategray;
+}
+
+/* The header's menu button hover */
+.header > span:hover
+{
+    background-color: whitesmoke;
+    cursor: pointer;
+}
+
+/* The header's buttons overall */
+.header > div
+{
+    display: none;
+    padding-left: 5px;
+}
+
+/* The header's menu displayed buttons*/
+.header > div > button
+{
+    width: 75px;
+    background-color: darkgrey;
+    color: darkslategray;
+    font-size: 1em;
+    font-family: 'Kanit';
+    font-weight: bold;
+}
+
+/* The header's menu displayed buttons hover*/
+.header > div > button:hover
+{
+    background-color: whitesmoke;
+    cursor: pointer;
+}
