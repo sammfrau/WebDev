@@ -1,9 +1,21 @@
 /* ======================== Overall ======================== */
 
+/* The color variables */
+:root
+{
+    --overallBackground: rgb(5, 0, 50);
+}
+
 /* The overall page */
 .overall
 {
     margin: 0;
+    z-index: -1;
+    background-color: var(--overallBackground);
+    background-image: url("/assets/overall/background.png");
+    background-repeat: repeat;
+    background-position: center;
+    background-size: 20px;
 }
 
 /* Font setup */

@@ -1,41 +1,31 @@
 /* ======================= Index Page ======================= */
 
-/* This page's background image */
-.page::before
+/* The color variables */
+:root
 {
-    content: "";
-    position: absolute;
-    z-index: -1;
-    width: 100%;
-    height: 100%;
-    background-color: darkslategray;
-    background-image: url("/assets/overall/background.png");
-    background-repeat: repeat;
-    background-position: center;
-    background-size: 20px;
+    --headerText: rgb(200, 200, 200);
+    --headerTextShadow: rgb(10, 10, 10);
+    --imageBorder: rgb(200, 200, 200);
+    --paragraphText: rgb(200, 200, 200);
+    --paragraphTextShadow: rgb(10, 10, 10);
 }
 
 /* This page's exclusive content */
 .page
 {
-    display: grid;
-    position: relative;
-    overflow: hidden;
-    min-height: 100vh;
-    color: whitesmoke;
-    font-family: 'Kanit';
-    text-align: center;
+    display: block;
+    min-height: 100dvh;
 }
 
 /* This page's header text */
 .page >  h1
 {
-    display: block;
     margin: 20px auto;
-    color: whitesmoke;
+    color: var(--headerText);
     font-family: 'Kanit';
-    font-size: 3em;
+    font-size: clamp(1.5em, 5vw, 3em);
     text-align: center;
+    text-shadow: 5px 0px 0px var(--headerTextShadow);
 }
 
 /* This page's image */
@@ -43,18 +33,18 @@
 {
     display: block;
     margin: 20px auto;
-    width: 512px;
-    max-width: 90%;
+    width: clamp(256px, 20vw, 512px);
     height: auto;
+    border: 5px solid var(--imageBorder)
 }
 
 /* This page's text */
 .page > p
 {
-    display: block;
     margin: 20px auto;
-    color: whitesmoke;
+    color: var(--paragraphText);
     font-family: 'Kanit';
-    font-size: 2em;
+    font-size: clamp(1em, 5vw, 2em);
     text-align: center;
+    text-shadow: 5px 0px 0px var(--paragraphTextShadow);
 }

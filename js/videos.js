@@ -1,18 +1,68 @@
 /* =================================== In Videos Page ================================== */
 
 // Accessing elements
-let buttonPage1 = document.getElementById('buttonPage1');
-let areaPage1 = document.getElementById('areaPage1');
-let buttonPage2 = document.getElementById('buttonPage2');
-let areaPage2 = document.getElementById('areaPage2');
+let buttonVideoMenu= document.getElementById('buttonVideoMenu');
+let areaVideoMenu = document.getElementById('areaVideoMenu');
+let buttonVideo1 = document.getElementById('buttonVideo1');
+let buttonVideo2 = document.getElementById('buttonVideo2');
+let video = document.getElementById('video');
+
+// Defining elements
+let videoSource1 = '/assets/videos/korokLaunch.mp4';
+let videoSource2 = '/assets/videos/chaos.mp4';
+let videoAlt1 = '.A Korok take off video.';
+let videoAlt2 = 'A very close call.';
+let selectedVideo= 'none';
 
 
-// Attaches the event listeners to this page's button for visibility
-buttonPage1.addEventListener('click', function()
+// Shows or hides an area when a button is clicked
+function toggleVisibility(element)
 {
-    toggleVisibility(areaPage1);
+    if(element.style.display == 'block')
+    {
+        element.style.display = 'none';
+    }
+    else
+    {
+        element.style.display = 'block';
+    }
+}
+
+// Shows or hides a video when a button is clicked
+function videoSelector(element, selection)
+{
+    element.style.display = 'none';
+    if(selection = 'video1')
+    {
+        video.src = videoSource1;
+        video.alt = videoAlt1;
+        element.style.display = 'block';
+    }
+    else if(selection = 'video2')
+    {
+        video.src = videoSource2;
+        video.alt = videoAlt2;
+        element.style.display = 'block';
+    }
+}
+
+
+// Attaches the event listeners to the Video Menu for visibility
+buttonVideoMenu.addEventListener('click', function()
+{
+    toggleVisibility(areaVideoMenu);
 });
-buttonPage2.addEventListener('click', function()
+
+// Attaches the event listeners to the Video Menu for visibility
+buttonVideo1.addEventListener('click', function()
 {
-    toggleVisibility(areaPage2);
+    selectedVideo = 'video1';
+    videoSelector(video, selectedVideo);
+});
+
+// Attaches the event listeners to the Video Menu for visibility
+buttonVideo2.addEventListener('click', function()
+{
+    selectedVideo = 'video2';
+    videoSelector(video, selectedVideo);
 });

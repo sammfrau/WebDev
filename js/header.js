@@ -17,11 +17,8 @@ let linkVideos = './videos.html';
 function toggleVisibility(element)
 {
     // This looks at the actual style being applied by the CSS file
-    let currentDisplay = window.getComputedStyle(element).display;
-
     if(element.style.display == 'block')
     {
-        
         element.style.display = 'none';
     }
     else

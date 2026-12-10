@@ -31,22 +31,12 @@
 
         <!-- The specific page itself -->
         <page class="page">
-            <div class="areaPage1">
-                <h1 id="textHeader1">Korok Video</h1>
-                <button id="buttonPage1">Click me!</button>
-                <div id="areaPage1">
-                    <video controls autoplay muted src="/assets/videos/korokLaunch.mp4" alt="A Korok take off video." width="1280" height="720"></video>
-                    <p>He's having fun!</p>
-                </div>
+            <button id="buttonVideoMenu" class="material-symbols-outlined">Select Video</button>
+            <div id="areaVideoMenu">
+                <button id="buttonVideo1">Korok Video</button>
+                <button id="buttonVideo2">F-Zero 99 Video</button>
             </div>
-            <div class="areaPage2">
-                <h1 id="textHeader2">F-Zero 99 Video</h1>
-                <button id="buttonPage2">Click me!</button>
-                <div id="areaPage2">
-                    <video controls autoplay muted src="/assets/videos/chaos.mp4" alt="A very close call." width="1280" height="720"></video>
-                    <p>Close Call</p>
-                </div>
-            </div>
+            <video id="video" controls></video>
             <script src="/js/videos.js" defer></script>
         </page>
 
