@@ -76,11 +76,12 @@
 .page > div2 > img
 {
     display: inline;
-    padding: 25px;
+    margin: 5px;
     align-items: center;
     width: clamp(256px, 20vw, 512px);
     height: auto;
     text-shadow: 5px 0px 0px var(--paragraphTextShadow);
+    border: 5px solid var(--imageBorder)
 }
 
 /* This page's James text*/

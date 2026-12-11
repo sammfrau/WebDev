@@ -12,8 +12,7 @@ let videoSource1 = '/assets/videos/korokLaunch.mp4';
 let videoSource2 = '/assets/videos/chaos.mp4';
 let videoAlt1 = '.A Korok take off video.';
 let videoAlt2 = 'A very close call.';
-let selectedVideo= 'none';
-
+let videoPrevious = 'none';
 
 // Shows or hides an area when a button is clicked
 function toggleVisibility(element)
@@ -31,18 +30,28 @@ function toggleVisibility(element)
 // Shows or hides a video when a button is clicked
 function videoSelector(element, selection)
 {
-    element.style.display = 'none';
-    if(selection = 'video1')
+    switch(selection)
     {
-        video.src = videoSource1;
-        video.alt = videoAlt1;
-        element.style.display = 'block';
-    }
-    else if(selection = 'video2')
-    {
-        video.src = videoSource2;
-        video.alt = videoAlt2;
-        element.style.display = 'block';
+        case videoPrevious:
+            element.style.display = 'none';
+            videoPrevious = 'none';
+            break;
+        case 'video1':
+            element.src = videoSource1;
+            element.alt = videoAlt1;
+            element.style.display = 'block';
+            videoPrevious = 'video1';
+            break;
+        case 'video2':
+            element.src = videoSource2;
+            element.alt = videoAlt2;
+            element.style.display = 'block';
+            videoPrevious = 'video2';
+            break;
+        default:
+            element.style.display = 'none';
+            videoPrevious = 'none';
+            break;
     }
 }
 
@@ -56,13 +65,11 @@ buttonVideoMenu.addEventListener('click', function()
 // Attaches the event listeners to the Video Menu for visibility
 buttonVideo1.addEventListener('click', function()
 {
-    selectedVideo = 'video1';
-    videoSelector(video, selectedVideo);
+    videoSelector(video, 'video1');
 });
 
 // Attaches the event listeners to the Video Menu for visibility
 buttonVideo2.addEventListener('click', function()
 {
-    selectedVideo = 'video2';
-    videoSelector(video, selectedVideo);
+    videoSelector(video, 'video2');
 });
