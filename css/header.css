@@ -30,12 +30,12 @@
 {
     display: flex;
     width: auto;
-    height: clamp(20px, 5vh, 60px);
+    height: clamp(20px, 4vh, 60px);
     aspect-ratio: 1 / 1;
     object-fit: contain;
     justify-content: center;
     align-items: center;
-    font-size: clamp(20px, 5vh, 60px);
+    font-size: clamp(16px, 4vh, 64px);
     font-family: 'Kanit';
     font-weight: bold;
     text-align: center;
@@ -64,7 +64,7 @@
 {
     display: inline;
     width: clamp(16px, 15vw, 128px);;
-    height: clamp(20px, 5vh, 60px);
+    height: clamp(20px, 4vh, 60px);
     background-color: var(--menuButton);
     border: 0;
     color: var(--menuText);
@@ -89,7 +89,7 @@
     margin-right: clamp(16px, 6vw, 128px);
     margin-top: auto;
     margin-bottom: auto;
-    font-size: clamp(0.5rem, 3vh, 3.0rem);
+    font-size: clamp(0.5rem, 2vh, 3.0rem);
     font-family: 'Kanit';
     font-weight: bold;
     text-align: center;
