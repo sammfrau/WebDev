@@ -7,7 +7,6 @@
         <style>
             @import url('https://fonts.googleapis.com/css2?family=Kanit&display=swap');
         </style>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&ampicon_names=menu" />
         <title>BerrySun's Website</title>
         <link rel="stylesheet" href="/css/overall.css">
         <link rel="stylesheet" href="/css/header.css">
@@ -20,12 +19,13 @@
     <body class="overall">
         <!-- Page header and page menu for site navigation -->
         <header class="header">
-            <span id="buttonMenu" class="material-symbols-outlined">menu</span>
+            <button id="buttonMenu">≡</button>
             <div id="areaMenu">
                 <button id="buttonHome">Home</button>
                 <button id="buttonAbout">About</button>
                 <button id="buttonVideos">Videos</button>
             </div>
+            <p>Sam's Website</p>
             <script src="/js/header.js" defer></script>
         </header>
 
@@ -36,7 +36,7 @@
                 <button id="buttonVideo1">Korok Video</button>
                 <button id="buttonVideo2">F-Zero 99 Video</button>
             </div>
-            <video id="video" controls></video>
+            <iframe id="videoPlayer" allow="encrypted-media" allowfullscreen></iframe>
             <script src="/js/videos.js" defer></script>
         </page>
 

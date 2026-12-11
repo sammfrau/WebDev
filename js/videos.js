@@ -5,14 +5,15 @@ let buttonVideoMenu= document.getElementById('buttonVideoMenu');
 let areaVideoMenu = document.getElementById('areaVideoMenu');
 let buttonVideo1 = document.getElementById('buttonVideo1');
 let buttonVideo2 = document.getElementById('buttonVideo2');
-let video = document.getElementById('video');
+let videoPlayer = document.getElementById('videoPlayer');
+
+// Defining constant elements
+const videoID1 = 'https://www.youtube.com/embed/H--r1sTBQ20?autoplay=0';
+const videoID2 = 'https://www.youtube.com/embed/JKA65y_0iVc?autoplay=0'
 
 // Defining elements
-let videoSource1 = '/assets/videos/korokLaunch.mp4';
-let videoSource2 = '/assets/videos/chaos.mp4';
-let videoAlt1 = '.A Korok take off video.';
-let videoAlt2 = 'A very close call.';
 let videoPrevious = 'none';
+
 
 // Shows or hides an area when a button is clicked
 function toggleVisibility(element)
@@ -37,14 +38,12 @@ function videoSelector(element, selection)
             videoPrevious = 'none';
             break;
         case 'video1':
-            element.src = videoSource1;
-            element.alt = videoAlt1;
+            element.src = videoID1;
             element.style.display = 'block';
             videoPrevious = 'video1';
             break;
         case 'video2':
-            element.src = videoSource2;
-            element.alt = videoAlt2;
+            element.src = videoID2;
             element.style.display = 'block';
             videoPrevious = 'video2';
             break;
@@ -53,6 +52,7 @@ function videoSelector(element, selection)
             videoPrevious = 'none';
             break;
     }
+    toggleVisibility(areaVideoMenu);
 }
 
 
@@ -65,11 +65,11 @@ buttonVideoMenu.addEventListener('click', function()
 // Attaches the event listeners to the Video Menu for visibility
 buttonVideo1.addEventListener('click', function()
 {
-    videoSelector(video, 'video1');
+    videoSelector(videoPlayer, 'video1');
 });
 
 // Attaches the event listeners to the Video Menu for visibility
 buttonVideo2.addEventListener('click', function()
 {
-    videoSelector(video, 'video2');
+    videoSelector(videoPlayer, 'video2');
 });
